@@ -16,8 +16,8 @@ The following figure summarizes the application from a high level.
 (TODO: Conceptual diagram here)
 
 
-1. Architecture
-2. Crowdsourcing and Quality Control
+1. Architecture (TODO: Felix)
+2. Crowdsourcing and Quality Control (TODO: Everyone)
 3. [Developer Guide](https://github.com/suhridsatyal/StackAnnotator/wiki/Developer-Guide)
 4. API Documentation (TODO Geoffrey)
 
