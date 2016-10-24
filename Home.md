@@ -6,6 +6,16 @@ developer community at twitter.
 
 TODO: Screenshots (Popovers: the one for requesting video, and the one which has videos)
 
+This application supports two types of users: Experts and Researcher. Experts are users who know and understand
+a particular topic. Researchers are users who would like to know more about this topic.
+Researchers can use this application to highlight text in StackOverflow answers, and ask the community for Explanation, Tutorial, or Demo, in the form of Youtube videos. 
+
+These requests are tweeted by this application. Each tweet has a URL, which leads to a page where the text is highlighed. Under the highlighted text, experts can submit Youtube URLs.
+The following figure summarizes the application from a high level.
+
+(TODO: Conceptual diagram here)
+
+
 1. Architecture
 2. Crowdsourcing and Quality Control
 3. [Developer Guide](https://github.com/suhridsatyal/StackAnnotator/wiki/Developer-Guide)
