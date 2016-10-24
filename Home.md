@@ -6,7 +6,7 @@ developer community at twitter.
 
 TODO: Screenshots (Popovers: the one for requesting video, and the one which has videos)
 
-1. Project Architecture
+1. Architecture
 2. Crowdsourcing and Quality Control
 3. [Developer Guide](https://github.com/suhridsatyal/StackAnnotator/wiki/Developer-Guide)
 4. API Documentation (TODO Geoffrey)
