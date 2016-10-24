@@ -6,7 +6,7 @@ developer community at twitter.
 
 TODO: Screenshots (Popovers: the one for requesting video, and the one which has videos)
 
-This application supports two types of users: Experts and Researcher. Experts are users who know and understand
+This application supports two types of users: Expert and Researcher. Experts are users who know and understand
 a particular topic. Researchers are users who would like to know more about this topic.
 Researchers can use this application to highlight text in StackOverflow answers, and ask the community for Explanation, Tutorial, or Demo, in the form of Youtube videos. 
 
