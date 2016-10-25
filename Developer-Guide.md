@@ -56,3 +56,10 @@ Development Workflow
   `stack_annotator/assets` on your host, and execute `grunt serve`.
   If you want to serve frontend from the container, execute 
   `make` in `stack_annotator/assets` inside the container.
+
+- If you want to work on the backend, ensure that your code is covered
+  by unit tests. To run unit tests, execute `python manage.py test`.
+  When working on backend, you might want to use development server.
+  To do so, stop nginx and uwsgi services inside the container. Then execute
+  `run-dev` script inside `stack_annotator` folder. This will serve the backend
+  on port `80`. 
