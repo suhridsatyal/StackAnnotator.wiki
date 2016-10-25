@@ -15,12 +15,16 @@ Inside "assets/app" you will find three folders; "images" "styles" and "scripts"
 
 The frontend code is written with Backbone.js and RequiresJS for MVC project structuring (Just a note; the code architecture looks very similar to the Django code structure).
 
-At the root, we have routes.js which provides url mappings to views located in the "assets/scripts/views" folder. These views will utilise templates located in the "assets/scripts/templates" folder to generate HTML (using underscore.js), as well as models located in the "assets/scripts/models" folder to retrieve resources from remote APIs (in particular, our backend API and the stackexchange API). 
+At the root, we have routes.js which provides url mappings to views located in the "assets/scripts/views" folder. These views will utilise templates located in the "assets/scripts/templates" folder to generate HTML (using jQuery and Underscore.js), as well as models located in the "assets/scripts/models" folder to encapsulate and retrieve resources from remote APIs (in particular, our backend API and the stackexchange API). 
 
 (insert MVC diagram showing views, templates and models)
 
 ### Backend Code
 The backend code is located entirely inside the "annotator" folder, where you will find a typical Django project code framework (files such as views.py, models.py, urls.py etc).
+
+If you are not familiar with Django, urls.py describes the endpoint (url) mappings, directing requests to handlers in views.py. We use the "Django REST framework" libraries to implement the handlers, which also provides a web interface for each endpoint. Models.py describes the Django Models that correspond to a relation in the database where database operations are handled by the Django ORM.
+
+Tests are provided in tests.py to illustrate API behavior as well as perform sanity checks. 
 
 (insert MVC diagram showing views, templates and models)
 
