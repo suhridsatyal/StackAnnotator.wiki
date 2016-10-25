@@ -17,7 +17,7 @@ The tweet has three variables: the selected text, the URL, and the request type.
 
 2. _Quick and easy way of providing annotation._
 
-    For this purpose, we provide a URL that directs the user to a page where the text is highlighted. Under the highlighted text, we show an input form that allows the users to submit videos. In this form, we specify the type of video that was asked by researchers to that there is no confusion about the task.
+    For this purpose, we provide a URL that directs the user to a page where the text is highlighted. Under the highlighted text, we show an input form that allows the users to submit videos. In this form, we specify the type of video that was asked by researchers so that there is no confusion about the task.
 
 
 
