@@ -7,7 +7,7 @@ We have designed our Crowdsourcing approach using Malone et. al's [work on Colle
 | Task Quality Control | Experts | Love | Voting |
 
 
-When researchers selects text on an answer, they can ask for three type of Youtube videos: Tutorials, Explanation, and Demo. Our system tweets a request for such video with a shortened URL that allows experts on Stackoverflow to see the highlighted text and post a Youtube video.
+When researchers select a text on an answer, they can ask for three type of Youtube videos: Tutorials, Explanation, and Demo. Our system tweets a request for such video with a shortened URL that allows experts on Stackoverflow to see the highlighted text and post a Youtube video.
 
 The tweet has three variables: the selected text, the URL, and the request type. One key challenge is fitting all relevant details into a tweet. Since tweets have a character limit, this is not possible. Therefore the following two features are essential to ensure that we don't get bad feedback from crowd:
 
