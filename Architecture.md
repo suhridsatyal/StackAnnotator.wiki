@@ -1,9 +1,9 @@
 ## Overview
-Our project is comprised of two independent applications, the **Web UI or frontend** and **backend** that communicate with each other. They can even be deployed on different servers. The **Web UI** code communicates to the **backend** through a RESTful API, as well as with other APIs such as the stackexchange API.
+Our project is comprised of two independent applications, the **Web UI or frontend** and **backend** that communicate with each other. They can even be deployed on different servers. The **Web UI** code communicates to the **backend** through a RESTful **[API](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/annotator)**, as well as with the stackexchange API.
 
 ![Architectural Diagram](https://s14.postimg.org/tax5lpsa9/Phase2_Structure_Diagram2.png)
 
-## Architecture and Directory Description
+## Architecture and Directory Guide
 The entire project is located inside the "[stack_annotator](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator)" folder. 
 It is broken into two components; the **Web UI or frontend** and **backend**: 
 
@@ -19,7 +19,7 @@ Inside "assets/app" you will find three folders; "[images](https://github.com/su
 
 The frontend code is written with Backbone.js and RequiresJS for MVC project structuring (Just a note; the code architecture looks very similar to the Django code structure).
 
-At the [root](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets), we have routes.js which provides url mappings to views located in the "[assets/scripts/views](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts/views)" folder. These views, which contain the main logic of the application, will utilise templates located in the "[assets/scripts/templates](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts/templates)" folder to generate HTML (using jQuery and Underscore.js), as well as models located in the "[assets/scripts/models](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts/models)" folder to encapsulate and retrieve resources from remote APIs (in particular, our backend API and the stackexchange API). 
+At the [root](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts), we have routes.js which provides url mappings to views located in the "[assets/scripts/views](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts/views)" folder. These views, which contain the main logic of the application, will utilise templates located in the "[assets/scripts/templates](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts/templates)" folder to generate HTML (using jQuery and Underscore.js), as well as models located in the "[assets/scripts/models](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts/models)" folder to encapsulate and retrieve resources from remote APIs (in particular, our backend API and the stackexchange API). 
 
 (insert MVC diagram showing views, templates and models)
 
