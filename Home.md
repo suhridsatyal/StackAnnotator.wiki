@@ -13,10 +13,9 @@ Researchers can use this application to highlight text in StackOverflow answers,
 These requests are tweeted by this application. Each tweet has a URL, which leads to a page where the text is highlighed. Under the highlighted text, experts can submit Youtube URLs.
 The following figure summarizes the application from a high level.
 
-(TODO: Conceptual diagram here)
+![Conceptual Diagram](https://s3.postimg.org/ls9hyvf0z/image.png)
 
-
-1. Architecture (TODO: Felix)
+1. [Architecture](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture)
 2. [Crowdsourcing and Quality Control] (https://github.com/suhridsatyal/StackAnnotator/wiki/Crowdsourcing-and-Quality-Control)(TODO: Everyone)
 3. [Developer Guide](https://github.com/suhridsatyal/StackAnnotator/wiki/Developer-Guide)
 4. API Documentation (TODO Geoffrey)
