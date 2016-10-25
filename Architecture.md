@@ -11,9 +11,9 @@ It is broken into two components; the **Web UI or frontend** and **backend**:
 ### Web UI Code
 **_Directory_**
 
-The frontend code is located entirely inside the "[assets](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets)" folder, where you will find at the root directory tool configurations (for grunt, bower etc), that will compile the code located in "assets/app", and output to the folder "static" (note: this folder is created at compile time).
+The frontend code is located entirely inside the "[assets](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets)" folder, where you will find at the root directory tool configurations (for grunt, bower etc), that will compile the code located in "[assets/app](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app)", and output to the folder "static" (note: this folder is created at compile time).
 
-Inside "assets/app" you will find three folders; "[images](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/images)" "[styles](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/styles)" and "[scripts](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts)" for image resources, stylesheets (Sass CSS) and the frontend code respectively. 
+Inside "[assets/app](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app)" you will find three folders; "[images](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/images)" "[styles](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/styles)" and "[scripts](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts)" for image resources, stylesheets (Sass CSS) and the frontend code respectively. 
 
 **_Architecture_**
 
