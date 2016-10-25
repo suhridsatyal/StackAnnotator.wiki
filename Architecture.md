@@ -13,7 +13,8 @@ The frontend code is located entirely inside the "assets" folder, where you will
 
 Inside "assets/app" you will find three folders; "images" "styles" and "scripts" for image resources, stylesheets (Sass CSS) and the frontend code respectively. 
 
-The frontend code is written with Backbone.js and RequiresJS for MVC project structuring (Just a note; the code architecture looks very similar to the Django code structure). 
+The frontend code is written with Backbone.js and RequiresJS for MVC project structuring (Just a note; the code architecture looks very similar to the Django code structure).
+
 At the root, we have routes.js which provides url mappings to views located in the "assets/scripts/views" folder. These views will utilise templates located in the "assets/scripts/templates" folder to generate HTML (using underscore.js), as well as models located in the "assets/scripts/models" folder to retrieve resources from remote APIs (in particular, our backend API and the stackexchange API). 
 
 (insert MVC diagram showing views, templates and models)
