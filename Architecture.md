@@ -1,28 +1,36 @@
 ## Project Overview
-Our project is comprised of two independent **Web UI or frontend** and **backend** applications that communicate with each other. They can even be deployed on different servers. The **Web UI** code communicates to the **backend** through a RESTful API, as well as with other APIs such as the stackexchange API.
+Our project is comprised of two independent applications, the **Web UI or frontend** and **backend** that communicate with each other. They can even be deployed on different servers. The **Web UI** code communicates to the **backend** through a RESTful API, as well as with other APIs such as the stackexchange API.
 
 ![Architectural Diagram](https://s14.postimg.org/tax5lpsa9/Phase2_Structure_Diagram2.png)
 
 ## Code Architecture and Directory Description
-The entire project is located inside the "stack_annotator" folder. 
+The entire project is located inside the "[stack_annotator](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator)" folder. 
 It is broken into two components; the **Web UI or frontend** and **backend**: 
 
 
 ### Frontend Code
-The frontend code is located entirely inside the "assets" folder, where you will find at the root directory tool configurations (for grunt, bower etc), that will compile the code located in "assets/app", and output to the folder "static" (note: this folder is created at compile time).
+**_Directory_**
 
-Inside "assets/app" you will find three folders; "images" "styles" and "scripts" for image resources, stylesheets (Sass CSS) and the frontend code respectively. 
+The frontend code is located entirely inside the "[assets](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets)" folder, where you will find at the root directory tool configurations (for grunt, bower etc), that will compile the code located in "assets/app", and output to the folder "static" (note: this folder is created at compile time).
+
+Inside "assets/app" you will find three folders; "[images](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/images)" "[styles](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/styles)" and "[scripts](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts)" for image resources, stylesheets (Sass CSS) and the frontend code respectively. 
+
+**_Architecture_**
 
 The frontend code is written with Backbone.js and RequiresJS for MVC project structuring (Just a note; the code architecture looks very similar to the Django code structure).
 
-At the root, we have routes.js which provides url mappings to views located in the "assets/scripts/views" folder. These views will utilise templates located in the "assets/scripts/templates" folder to generate HTML (using jQuery and Underscore.js), as well as models located in the "assets/scripts/models" folder to encapsulate and retrieve resources from remote APIs (in particular, our backend API and the stackexchange API). 
+At the root, we have routes.js which provides url mappings to views located in the "[assets/scripts/views](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts/views)" folder. These views, which contain the main logic of the application, will utilise templates located in the "[assets/scripts/templates](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts/templates)" folder to generate HTML (using jQuery and Underscore.js), as well as models located in the "[assets/scripts/models](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets/app/scripts/models)" folder to encapsulate and retrieve resources from remote APIs (in particular, our backend API and the stackexchange API). 
 
 (insert MVC diagram showing views, templates and models)
 
 ### Backend Code
-The backend code is located entirely inside the "annotator" folder, where you will find a typical Django project code framework (files such as views.py, models.py, urls.py etc).
+**_Directory_**
 
-If you are not familiar with Django, urls.py describes the endpoint (url) mappings, directing requests to handlers in views.py. We use the "Django REST framework" libraries to implement the handlers, which also provides a web interface for each endpoint. Models.py describes the Django Models that correspond to a relation in the database where database operations are handled by the Django ORM.
+The backend code is located entirely inside the "[annotator](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/annotator)" folder, where you will find a typical Django project code framework (files such as views.py, models.py, urls.py etc).
+
+**_Architecture_**
+
+If you are not familiar with Django, urls.py describes the endpoint (url) mappings, directing requests to handlers in views.py. We use the "Django REST framework" libraries to implement the handlers, which also provides a web interface for each endpoint. Models.py describes the Django Models that correspond to relations in the database (provided by the Django ORM). Details of the API are located **[here](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/annotator)**.
 
 Tests are provided in tests.py to illustrate API behavior as well as perform sanity checks. 
 
