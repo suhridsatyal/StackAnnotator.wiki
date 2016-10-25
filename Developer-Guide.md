@@ -44,13 +44,11 @@ Development Workflow
   Use your keys to twitter, google, and stackoverflow in django and backbone
   setting files.
 
-- Put the following line in `/etc/hosts`
-  `127.0.1.1	stackannotator.com www.stackannotator.com`
-  Then visit `stackannotator.com`.
+- Put the following line in `/etc/hosts`:
 
-- To work with django development server,
-  run `stack_annotator/run_dev` inside container. Make sure that
-  nginx service is stopped. 
+  `127.0.1.1	stackannotator.com www.stackannotator.com`
+
+  Then visit `stackannotator.com`.
 
 - If you want to work on the front-end independently, go to
   `stack_annotator/assets` on your host, and execute `grunt serve`.
@@ -61,5 +59,5 @@ Development Workflow
   by unit tests. To run unit tests, execute `python manage.py test`.
   When working on backend, you might want to use development server.
   To do so, stop nginx and uwsgi services inside the container. Then execute
-  `run-dev` script inside `stack_annotator` folder. This will serve the backend
+  `stack_annotator/run_dev` inside the container. This will serve the backend
   on port `80`. 
