@@ -1,5 +1,5 @@
 ## Overview
-Our project is comprised of two independent applications, the **[Web UI or frontend](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture#web-ui-code)** and **[backend](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture#backend-code)** that communicate with each other. They can even be deployed on different servers. The **Web UI** code communicates to the **backend** through a RESTful **[API](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/annotator)**, as well as with the stackexchange API.
+Our project is comprised of two independent applications, the **[Web UI or frontend](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture#web-ui-code)** and **[backend](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture#backend-code)** that communicate with each other. They can even be deployed on different servers. The **Web UI** code communicates to the **backend** through a RESTful **[API](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/annotator)**.
 
 ![Architectural Diagram](https://s14.postimg.org/tax5lpsa9/Phase2_Structure_Diagram2.png)
 
