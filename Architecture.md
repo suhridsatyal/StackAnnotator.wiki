@@ -1,5 +1,5 @@
 ## Overview
-Our project is comprised of two independent applications, the **Web UI or frontend** and **backend** that communicate with each other. They can even be deployed on different servers. The **Web UI** code communicates to the **backend** through a RESTful **[API](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/annotator)**, as well as with the stackexchange API.
+Our project is comprised of two independent applications, the **[Web UI or frontend](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture#frontend-code)** and **[backend](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture#backend-code)** that communicate with each other. They can even be deployed on different servers. The **Web UI** code communicates to the **backend** through a RESTful **[API](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/annotator)**, as well as with the stackexchange API.
 
 ![Architectural Diagram](https://s14.postimg.org/tax5lpsa9/Phase2_Structure_Diagram2.png)
 
@@ -8,7 +8,7 @@ The entire project is located inside the "[stack_annotator](https://github.com/s
 It is broken into two components; the **Web UI or frontend** and **backend**: 
 
 
-### Frontend Code
+### Web UI Code
 **_Directory_**
 
 The frontend code is located entirely inside the "[assets](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/assets)" folder, where you will find at the root directory tool configurations (for grunt, bower etc), that will compile the code located in "assets/app", and output to the folder "static" (note: this folder is created at compile time).
@@ -30,9 +30,9 @@ The backend code is located entirely inside the "[annotator](https://github.com/
 
 **_Architecture_**
 
-If you are not familiar with Django, urls.py describes the endpoint (url) mappings, directing requests to handlers in views.py. Models.py describes the Django Models that correspond to relations in the Postgres database (provided by the Django ORM). Details of the API are located **[here](https://github.com/suhridsatyal/StackAnnotator/tree/develop/stack_annotator/annotator)**. We use the "Django REST framework" libraries to implement the handlers, which also provides a web interface for each endpoint.
+If you are not familiar with Django, [urls.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/urls.py) describes the endpoint (url) mappings, directing requests to handlers in [views.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/views.py). [models.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/models.py) describes the Django Models that correspond to relations in the Postgres database (provided by the Django ORM). We use the "Django REST framework" libraries to implement the handlers, which also provides a web interface for each endpoint.
 
-Tests are provided in tests.py to illustrate API behavior as well as perform sanity checks. 
+Tests are provided in [tests.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/tests.py) to illustrate API behavior as well as perform sanity checks. 
 
 (insert MVC diagram showing views, templates and models)
 
