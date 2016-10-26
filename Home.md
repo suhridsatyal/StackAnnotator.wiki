@@ -6,7 +6,7 @@ developer community at twitter.
 
 ![popup menu](https://s20.postimg.org/6yy8x42n1/displayTask.png)
 
-_Popup Menu Appearing after an Answer keyword is highlighted_
+_Popup Menu appearing after an Answer keyword is highlighted_
 
 ![has annotation](https://s20.postimg.org/gr5igi2xp/reportVideo.png)
 
