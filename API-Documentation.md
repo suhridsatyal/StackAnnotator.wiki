@@ -30,6 +30,7 @@
 | question_id     | question of the annotation | 12345678 |
 | answer_id     | answer of the annotation      | 87654321 |
 | keyword | highlighted keyword     |   django internals |
+| videos(optional) | a list of videos   |   ['external_id':12, 'keyword':4YCnpXqFjgM] |
 
 **Response**:
 ```javascript
@@ -55,7 +56,8 @@ HTTP 201 Created
 | :-------------: |:-------------:| :-------------:|
 | external_id | youtube id of a video | 4YCnpXqFjgM |
 | annotation_id | foreign key id to annotation | 4 |
-| description | A string describing video | "Explanation" |
+| description(optional) | A string describing video | "Explanation" |
+| starttime(optional) | start time of video | "2m30s" |
 
 **Response**:
 ```javascript
