@@ -4,11 +4,11 @@ StackAnnotator is a web application that allows you to add and ask for annotatio
 Visit a StackOverflow answer in this application, highlight phrases, and ask for youtube videos from your
 developer community at twitter.
 
-![popup menu](https://s20.postimg.org/6yy8x42n1/displayTask.png)
+![popup menu](https://s10.postimg.org/vdcnlt0ix/popover.png)
 
 _Popup Menu appearing after an Answer keyword is highlighted_
 
-![has annotation](https://s20.postimg.org/gr5igi2xp/reportVideo.png)
+![has annotation](https://s14.postimg.org/lod7cf4yp/report_Video.png)
 
 _Video Annotations Menu appearing after annotation is moused over_
 
