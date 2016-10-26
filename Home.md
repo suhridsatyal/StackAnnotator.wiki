@@ -10,7 +10,7 @@ _Popup Menu appearing after an Answer keyword is highlighted_
 
 ![has annotation](https://s20.postimg.org/gr5igi2xp/reportVideo.png)
 
-_Video Annotation being viewed after annotation is moused over_
+_Video Annotations Menu appearing after annotation is moused over_
 
 
 This application supports two types of users: Expert and Researcher. Experts are users who know and understand
