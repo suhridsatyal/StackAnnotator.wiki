@@ -60,3 +60,9 @@ Development Workflow
   To do so, stop nginx and uwsgi services inside the container. Then execute
   `stack_annotator/run_dev` inside the container. This will serve the backend
   on port `80`. 
+
+Configuration
+==============
+To use this application, you will need your Twitter, StackOverflow, and Google keys.
+Twitter and Google keys should be placed in `settings.py` of the backend.
+StackOverflow key should be placed in `config.js` of the frontend.
