@@ -18,7 +18,7 @@ a particular topic. Researchers are users who would like to know more about this
 Researchers can use this application to highlight text in StackOverflow answers, and ask the community for Explanation, Tutorial, or Demo, in the form of Youtube videos. 
 
 These requests are tweeted by this application. Each tweet has a URL, which leads to a page where the text is highlighed. Under the highlighted text, experts can submit Youtube URLs.
-The following figure summarizes the application from a high level.
+The following figure summarizes the application from a high level:
 
 ![Conceptual Diagram](https://s3.postimg.org/ls9hyvf0z/image.png)
 
