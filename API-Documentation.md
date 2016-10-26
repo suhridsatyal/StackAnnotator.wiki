@@ -38,8 +38,8 @@ Sample data required to create a task:
 
 | Parameter     | Description       | Example  |
 | :-------------: |:-------------:| :-------------:|
-| question_id     | question of the annotation | 1 |
-| answer_id     | answer of the annotation      |   2 |
-| keyword | highlighted keyword     |   django internals |
-| annotation_url | url of where annotation is (with question and answer id)  | www.stackannotator.com/#question/12345678/87654321/...  |
+| question_id | question of the annotation | 1 |
+| answer_id | answer of the annotation | 2 |
+| keyword | highlighted keyword | django internals |
+| annotation_url | url of where annotation is (with question and answer id) | www.stackannotator.com/#question/12345678/87654321/... |
 | task_type | type of video request; explanation(0), tutorial(1) or usage(2) | 1 |
