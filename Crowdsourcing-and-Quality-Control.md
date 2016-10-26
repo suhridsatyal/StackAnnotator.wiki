@@ -24,7 +24,7 @@ The tweet has three variables: the selected text, the URL, and the request type.
 
 We rely on the crowd to control quality of the annotation requests and the videos. If researchers have highlighted meaningless text and made a request, the community can report such requests and have it removed. 
 
-We use to use a simple formula to allow researchers to hide meaningless text. We allocate a parameter `understand_count` which increments every time a report is made. When it reaches more than `3`, we hide the text from the user. We chose `3` since it is very unlikely for many users to falsely report the text when it is useful.
+We use to use a simple formula to allow researchers to hide meaningless text. We allocate a parameter `understand_count` which increments every time a report is made. When it reaches more than `3`, we hide the text from the user. We chose `3` since it is very unlikely for many users to falsely report the text when it is useful. The following screenshot shows how annotations can be reported:
 
 ![reportAnnotation](https://s20.postimg.org/ou3ortnj1/report_Anntoation.png)
 
@@ -32,6 +32,7 @@ Similarly, the community can control quality of videos by upvoting, downvoting, 
 
 There are two requirements that both must be satisfied in order to hide the video. The first requirement is when the reports/flags reach a number greater than 3. 
 The second requirement is that `upvotes < downvotes + 2*flags`. 
+The following screenshot shows interface for playing and evaluating a video:
 
 ![reportVideo](https://s20.postimg.org/m1ah7sn6l/report_Video.png)
 
