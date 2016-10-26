@@ -14,6 +14,7 @@
 | video | POST | Increments flags of an annotation  | /api/video/3/flag |
 | video | POST | Increments upvotes of an annotation  | /api/video/3/upvote |
 | video | POST  | Increments downvotes of an annotation  | /api/video/3/downvote |
+| video | PUT | Updates a video | /api/video/3 |
 | tasks | GET  | Gets all tasks  | /api/tasks/ |
 | tasks | POST  | Creates a task  | /api/tasks |
 | task | GET  | Gets tasks with particular id  | /api/task/3 |
