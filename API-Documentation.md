@@ -10,14 +10,14 @@
 | annotation | POST | Increments the parameter understand_count of an annotation | /api/annotation/3/understand_count |
 | videos | GET  | Gets a set of videos. Can filter by id | /api/videos |
 | videos | POST  | Creates a new video. | /api/videos |
-| video | GET  | Gets a particular of videos based on id  | /api/video/3 |
+| video | GET  | Gets a particular video based on id  | /api/video/3 |
 | video | POST | Increments flags of an annotation  | /api/video/3/flag |
 | video | POST | Increments upvotes of an annotation  | /api/video/3/upvote |
 | video | POST  | Increments downvotes of an annotation  | /api/video/3/downvote |
 | video | PUT | Updates a video | /api/video/3 |
 | tasks | GET  | Gets all tasks  | /api/tasks/ |
 | tasks | POST  | Creates a task, as well as an associated annotation  | /api/tasks |
-| task | GET  | Gets tasks with particular id  | /api/task/3 |
+| task | GET  | Gets tasks with a particular id  | /api/task/3 |
 
 ##Examples
 
