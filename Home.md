@@ -29,5 +29,5 @@ The following figure summarizes the application from a high level:
 4. [API Documentation](https://github.com/suhridsatyal/StackAnnotator/wiki/API Documentation)
 5. [Extensions and Future Work] (https://github.com/suhridsatyal/StackAnnotator/wiki/Extensions)
 
-
+You can visit a live version [here](http://stackannotator.com).
 
