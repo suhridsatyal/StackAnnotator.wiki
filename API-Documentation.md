@@ -16,7 +16,7 @@
 | video | POST  | Increments downvotes of an annotation  | /api/video/3/downvote |
 | video | PUT | Updates a video | /api/video/3 |
 | tasks | GET  | Gets all tasks  | /api/tasks/ |
-| tasks | POST  | Creates a task  | /api/tasks |
+| tasks | POST  | Creates a task, as well as an associated annotation  | /api/tasks |
 | task | GET  | Gets tasks with particular id  | /api/task/3 |
 
 ##Examples
@@ -27,12 +27,26 @@
 
 | Parameter     | Description       | Example  |
 | :-------------: |:-------------:| :-------------:|
-| question_id     | question of the annotation | 1 |
-| answer_id     | answer of the annotation      |   2 |
+| question_id     | question of the annotation | 12345678 |
+| answer_id     | answer of the annotation      | 87654321 |
 | keyword | highlighted keyword     |   django internals |
 
 **Response**:
+```javascript
+HTTP 201 Created
+  Allow: GET, POST, HEAD, OPTIONS
+  Content-Type: application/json
+  Vary: Accept
 
+{
+    "id": 138,
+    "question_id": 12345678,
+    "answer_id": 87654321,
+    "videos": [],
+    "keyword": "testKeyword",
+    "understand_count": 0
+}
+```
 ### Create a Video
 
 **Request**: POST /api/videos 
@@ -41,9 +55,26 @@
 | :-------------: |:-------------:| :-------------:|
 | external_id | youtube id of a video | 4YCnpXqFjgM |
 | annotation_id | foreign key id to annotation | 4 |
+| description | A string describing video | "Explanation" |
 
 **Response**:
+```javascript
+HTTP 201 Created
+  Allow: GET, POST, HEAD, OPTIONS
+  Content-Type: application/json
+  Vary: Accept
 
+{
+    "id": 15,
+    "external_id": "4YCnpXqFjgM",
+    "annotation_id": 4,
+    "downvotes": 0,
+    "upvotes": 0,
+    "flags": 0,
+    "start_time": "",
+    "description": "Explanation"
+}
+```
 ### Create a Task
 
 **Request**: POST /api/tasks
@@ -63,7 +94,7 @@ HTTP 201 Created
   Allow: GET, POST, HEAD, OPTIONS
   Content-Type: application/json
   Vary: Accept  
- {
+{
     "id": 410,
     "tweet_id": "791129182008909825",
     "task_type": 1,
