@@ -19,6 +19,7 @@ The following figure summarizes the application from a high level.
 2. [Crowdsourcing and Quality Control] (https://github.com/suhridsatyal/StackAnnotator/wiki/Crowdsourcing-and-Quality-Control)(TODO: Everyone)
 3. [Developer Guide](https://github.com/suhridsatyal/StackAnnotator/wiki/Developer-Guide)
 4. [API Documentation](https://github.com/suhridsatyal/StackAnnotator/wiki/API Documentation)
+5. [Extensions and Future Work] (https://github.com/suhridsatyal/StackAnnotator/wiki/Extensions)
 
 
 
