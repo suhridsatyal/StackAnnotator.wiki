@@ -1,5 +1,3 @@
-#API Documentation
-
 ##End Points
 
 | End Point     | HTTP Method       | Description | Example |
