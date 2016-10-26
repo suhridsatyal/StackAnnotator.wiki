@@ -10,7 +10,6 @@
 | videos | GET  | Gets a set of videos. Can filter by id | /api/videos |
 | videos | POST  | Creates a new video. | /api/videos |
 | video | GET  | Gets a particular of videos based on id  | /api/video/3 |
-| video | PUT  | Gets a set of videos  | /api/video |
 | tasks | GET  | Gets all tasks  | /api/tasks/ |
 | tasks | POST  | Creates a task  | /api/tasks |
 | task | GET  | Gets tasks with particular id  | /api/task/3 |
