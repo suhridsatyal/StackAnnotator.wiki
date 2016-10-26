@@ -6,7 +6,11 @@ developer community at twitter.
 
 ![popup menu](https://s20.postimg.org/6yy8x42n1/displayTask.png)
 
+_Popup Menu Appearing after an Answer keyword is highlighted_
+
 ![has annotation](https://s20.postimg.org/gr5igi2xp/reportVideo.png)
+
+_Video Annotation being viewed after annotation is moused over_
 
 This application supports two types of users: Expert and Researcher. Experts are users who know and understand
 a particular topic. Researchers are users who would like to know more about this topic.
