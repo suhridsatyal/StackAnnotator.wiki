@@ -8,7 +8,7 @@ developer community at twitter.
 
 _Popup Menu appearing after an Answer keyword is highlighted_
 
-![has annotation](https://s11.postimg.org/scxicejkj/report_Video.png)
+![has annotation](https://s16.postimg.org/65keaijwl/report_Video.png)
 
 _Video Annotations Menu appearing after annotation is moused over_
 
