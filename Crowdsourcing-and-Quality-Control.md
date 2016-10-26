@@ -21,5 +21,5 @@ The tweet has three variables: the selected text, the URL, and the request type.
 
 
 
-We also rely on the crowd to control quality of annotation requests and the videos. If researchers have highlighted meaningless text and made a request, the community can report such requests and have it removed. (@Geoffrey fill in details about algorithm).
-Similarly, the community can control quality of videos by upvoting, downvoting, or reporting them (@Geoffrey fill in details about algorithm).
+We also rely on the crowd to control quality of annotation requests and the videos. If researchers have highlighted meaningless text and made a request, the community can report such requests and have it removed. (@Geoffrey fill in details about algorithm, add screenshot).
+Similarly, the community can control quality of videos by upvoting, downvoting, or reporting them (@Geoffrey fill in details about algorithm, add screenshot).
