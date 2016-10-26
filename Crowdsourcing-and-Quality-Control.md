@@ -36,4 +36,4 @@ The following screenshot shows interface for playing and evaluating a video:
 
 ![reportVideo](https://s20.postimg.org/gr5igi2xp/reportVideo.png)
 
-The reason we have these two requirements is so that we don't remove the video due to invalid reports by a person even when there are a lot of upvotes.(@Whoever add screenshot)
+The reason we have these two requirements is so that we don't remove the video due to invalid reports by a person even when there are a lot of upvotes.
