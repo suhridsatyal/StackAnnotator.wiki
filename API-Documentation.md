@@ -7,12 +7,13 @@
 | annotations | GET | Gets a set of annotations. There options are to filter by question id or answer id | /api/annotations?answer_id=3|
 | annotations | POST | Creates a new annotation | /api/annotations |
 | annotation | GET | Gets a particular annotation based on id | /api/annotation/3 |
-| annotation | POST | Increments the parameter understand_count | /api/annotation/understand_count |
+| annotation | POST | Increments the parameter understand_count of an annotation | /api/annotation/3/understand_count |
 | videos | GET  | Gets a set of videos. Can filter by id | /api/videos |
 | videos | POST  | Creates a new video. | /api/videos |
 | video | GET  | Gets a particular of videos based on id  | /api/video/3 |
-| video | GET  | Gets a particular of videos based on id  | /api/video/3 |
-
+| video | POST | Increments flags of an annotation  | /api/video/3/flag |
+| video | POST | Increments upvotes of an annotation  | /api/video/3/upvote |
+| video | POST  | Increments downvotes of an annotation  | /api/video/3/downvote |
 | tasks | GET  | Gets all tasks  | /api/tasks/ |
 | tasks | POST  | Creates a task  | /api/tasks |
 | task | GET  | Gets tasks with particular id  | /api/task/3 |
