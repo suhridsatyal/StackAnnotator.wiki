@@ -12,6 +12,7 @@ _Popup Menu appearing after an Answer keyword is highlighted_
 
 _Video Annotation being viewed after annotation is moused over_
 
+
 This application supports two types of users: Expert and Researcher. Experts are users who know and understand
 a particular topic. Researchers are users who would like to know more about this topic.
 Researchers can use this application to highlight text in StackOverflow answers, and ask the community for Explanation, Tutorial, or Demo, in the form of Youtube videos. 
