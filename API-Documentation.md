@@ -22,18 +22,13 @@ Sample data required to create a annotation:
 | question_id     | question of the annotation | 1 |
 | answer_id     | answer of the annotation      |   2 |
 | keyword | highlighted keyword     |   django internals |
-| understand_count | counter for how many people didn't understand the annotation  | 2 |
 
 Sample data required to create a video:
 
 | Parameter     | Description       | Example  |
 | :-------------: |:-------------:| :-------------:|
 | external_id | youtube id of a video | 4YCnpXqFjgM |
-| annotation_id | foreign key to annotation | 
-| downvotes | downvotes for a video  |  15 |
-| upvotes | upvotes for a video  |  2 |
-| flags | amount of flags for a video |  1 |
-| description | description of video  | a good video |
+| annotation_id | foreign key id to annotation | 4 |
 
 Sample data required to create a task:
 
