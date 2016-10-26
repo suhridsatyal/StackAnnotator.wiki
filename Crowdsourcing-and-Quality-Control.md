@@ -28,10 +28,10 @@ We use to use a simple formula to allow researchers to hide meaningless text. We
 
 ![reportAnnotation](https://s20.postimg.org/e0w6jb68t/reportAnntoation.png)
 
-Similarly, the community can control quality of videos by upvoting, downvoting, or reporting them. We use a simple formula to allow the community to remove videos unrelated to the text. We allocate have 3 parameters: `flags`, `upvotes`, and `downvotes`. These are incremented every time a report, upvote or downvote is made.
+Similarly, the community can control quality of videos by upvoting, downvoting, or reporting them. We use a simple formula to allow the community to remove videos unrelated to the text. We allocate have 3 parameters: `reports`, `upvotes`, and `downvotes`. These are incremented every time a report, upvote or downvote is made.
 
-There are two requirements that both must be satisfied in order to hide the video. The first requirement is when the reports/flags reach a number greater than 3. 
-The second requirement is that `upvotes < downvotes + 2*flags`. 
+There are two requirements that both must be satisfied in order to hide the video. The first requirement is when the reports reach a number greater than 3. 
+The second requirement is that `upvotes < downvotes + 2*reports`. 
 The following screenshot shows interface for playing and evaluating a video:
 
 ![reportVideo](https://s20.postimg.org/gr5igi2xp/reportVideo.png)
