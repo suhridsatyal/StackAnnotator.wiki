@@ -11,6 +11,11 @@ following command:
 
 `docker exec -i -t stackannotator /bin/bash`
 
+You can add your keys to `settings.py` and `config.js` inside the container.
+After adding the keys, restart nginx and uwsgi:
+
+`service nginx restart && supervisorctl restart uwsgi`
+
 For troubleshooting, check `Dockerfile`
 
 
