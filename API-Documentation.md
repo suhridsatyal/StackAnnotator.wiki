@@ -30,7 +30,9 @@
 | question_id     | question of the annotation | 12345678 |
 | answer_id     | answer of the annotation      | 87654321 |
 | keyword | highlighted keyword     |   django internals |
-| videos(optional) | a list of videos   |   ['external_id':12, 'keyword':4YCnpXqFjgM] |
+| videos*| a list of videos as a string  |  "['external_id':12, 'keyword':4YCnpXqFjgM]" |
+  *_optional_
+
 
 **Response**:
 ```javascript
@@ -58,6 +60,7 @@ HTTP 201 Created
 | annotation_id | foreign key id to annotation | 4 |
 | description(optional) | A string describing video | "Explanation" |
 | starttime(optional) | start time of video | "2m30s" |
+
 
 **Response**:
 ```javascript
@@ -88,6 +91,7 @@ HTTP 201 Created
 | keyword | highlighted keyword | django internals |
 | annotation_url | url of where annotation is (with question and answer id) | www.stackannotator.com/#question/12345678/87654321/... |
 | task_type | type of video request; explanation(0), tutorial(1) or usage(2) | 1 |
+
 
 **Response**:
 
