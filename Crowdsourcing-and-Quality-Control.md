@@ -26,13 +26,13 @@ We rely on the crowd to control quality of the annotation requests and the video
 
 We use to use a simple formula to allow researchers to hide meaningless text. We allocate a parameter `understand_count` which increments every time a report is made. When it reaches more than `3`, we hide the text from the user. We chose `3` since it is very unlikely for many users to falsely report the text when it is useful.
 
-![reportAnnotation](https://postimg.org/image/l4w4fznij/17299c7b/)
+![reportAnnotation](https://postimg.org/image/5rnpidqn1/reportAnnotation.png)
 
 Similarly, the community can control quality of videos by upvoting, downvoting, or reporting them. We use a simple formula to allow the community to remove videos unrelated to the text. We allocate have 3 parameters: `flags`, `upvotes`, and `downvotes`. These are incremented every time a report, upvote or downvote is made.
 
 There are two requirements that both must be satisfied in order to hide the video. The first requirement is when the reports/flags reach a number greater than 3. 
 The second requirement is that `upvotes < downvotes + 2*flags`. 
 
-![reportVideo](https://postimg.org/image/8jwahtmxv/6d2e537a/)
+![reportVideo](https://postimg.org/image/8jwahtmxv/reportVideo.png)
 
 The reason we have these two requirements is so that we don't remove the video due to invalid reports by a person even when there are a lot of upvotes.(@Whoever add screenshot)
