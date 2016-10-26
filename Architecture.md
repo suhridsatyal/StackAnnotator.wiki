@@ -30,7 +30,7 @@ The backend application is located entirely inside the "[annotator](https://gith
 
 **_Architecture_**
 
-If you are not familiar with Django MVC framework, [urls.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/urls.py) describes the endpoint (url) mappings, directing requests to handlers (called 'Views') in [views.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/views.py). [models.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/models.py) describes the Django Models that correspond to relations in the Postgres database (provided by the Django ORM). We use the "Django REST framework" libraries to implement the request handlers, which also provides a web interface for each endpoint.
+If you are not familiar with Django MVC framework, [urls.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/urls.py) describes the endpoint (url) mappings, directing resource requests to handlers (called 'Views') in [views.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/views.py). [models.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/models.py) describes the Django Models that correspond to relations in the Postgres database (provided by the Django ORM). We use the "Django REST framework" libraries to implement the request handlers, which also provides a web interface for each endpoint.
 
 Tests are provided in [tests.py](https://github.com/suhridsatyal/StackAnnotator/blob/develop/stack_annotator/annotator/tests.py) to illustrate API behavior as well as perform sanity checks. 
 
