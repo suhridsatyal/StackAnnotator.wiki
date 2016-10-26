@@ -19,7 +19,11 @@
 | tasks | POST  | Creates a task  | /api/tasks |
 | task | GET  | Gets tasks with particular id  | /api/task/3 |
 
-Sample data required to create a annotation:
+##Examples
+
+### Create an Annotation
+
+**Request**: POST /api/annotations
 
 | Parameter     | Description       | Example  |
 | :-------------: |:-------------:| :-------------:|
@@ -27,19 +31,44 @@ Sample data required to create a annotation:
 | answer_id     | answer of the annotation      |   2 |
 | keyword | highlighted keyword     |   django internals |
 
-Sample data required to create a video:
+**Response**:
+
+### Create a Video
+
+**Request**: POST /api/videos 
 
 | Parameter     | Description       | Example  |
 | :-------------: |:-------------:| :-------------:|
 | external_id | youtube id of a video | 4YCnpXqFjgM |
 | annotation_id | foreign key id to annotation | 4 |
 
-Sample data required to create a task:
+**Response**:
+
+### Create a Task
+
+**Request**: POST /api/tasks
 
 | Parameter     | Description       | Example  |
 | :-------------: |:-------------:| :-------------:|
-| question_id | question of the annotation | 1 |
-| answer_id | answer of the annotation | 2 |
+| question_id | question of the annotation | 12345678 |
+| answer_id | answer of the annotation | 87654321 |
 | keyword | highlighted keyword | django internals |
 | annotation_url | url of where annotation is (with question and answer id) | www.stackannotator.com/#question/12345678/87654321/... |
 | task_type | type of video request; explanation(0), tutorial(1) or usage(2) | 1 |
+
+**Response**:
+
+```javascript
+HTTP 201 Created
+  Allow: GET, POST, HEAD, OPTIONS
+  Content-Type: application/json
+  Vary: Accept  
+ {
+    "id": 410,
+    "tweet_id": "791129182008909825",
+    "task_type": 1,
+    "annotation": 1374,
+    "created_on": "2016-10-26T04:07:50.362637Z",
+    "checked_on": "2016-10-26T04:07:50.362637Z"
+}
+```
