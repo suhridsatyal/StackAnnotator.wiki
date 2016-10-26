@@ -20,7 +20,16 @@ The tweet has three variables: the selected text, the URL, and the request type.
     For this purpose, we provide a URL that directs the user to a page where the text is highlighted. Under the highlighted text, we show an input form that allows the users to submit videos. In this form, we specify the type of video that was asked by researchers so that there is no confusion about the task.
 
 
+### Quality Control
 
-We also rely on the crowd to control quality of annotation requests and the videos. If researchers have highlighted meaningless text and made a request, the community can report such requests and have it removed. We have decided to use a simple formula to allow researchers to hide meaningless text. We allocate a parameter understand_count which increments every time a report is made. When it reaches more than 3, we hide the text from the user. We chose 3 since it is very unlikely for many users to falsely report the text when it is useful.(@Whoever add screenshot)
+We rely on the crowd to control quality of the annotation requests and the videos. If researchers have highlighted meaningless text and made a request, the community can report such requests and have it removed. 
 
-Similarly, the community can control quality of videos by upvoting, downvoting, or reporting them. We have decided to use a simple formula to allow the community to get remove videos unrelated to the text. We allocate have 3 parameter flags, upvotes and downvotes which increments every time a report, upvote or downvote is made. There are two requirements that both must be satisfied in order to hide the video. The first requirement is when the reports/flags reach a number greater than 3. The second requirement is that upvotes < downvotes + 2*flags. The reason we have these two requirements is so that we don't remove the video due to invalid reports by a person even when there are a lot of upvotes.(@Whoever add screenshot)
+We use to use a simple formula to allow researchers to hide meaningless text. We allocate a parameter `understand_count` which increments every time a report is made. When it reaches more than `3`, we hide the text from the user. We chose `3` since it is very unlikely for many users to falsely report the text when it is useful.
+(@Whoever add screenshot)
+
+Similarly, the community can control quality of videos by upvoting, downvoting, or reporting them. We use a simple formula to allow the community to remove videos unrelated to the text. We allocate have 3 parameters: `flags`, `upvotes`, and `downvotes`. These are incremented every time a report, upvote or downvote is made.
+
+There are two requirements that both must be satisfied in order to hide the video. The first requirement is when the reports/flags reach a number greater than 3. 
+The second requirement is that `upvotes < downvotes + 2*flags`. 
+
+The reason we have these two requirements is so that we don't remove the video due to invalid reports by a person even when there are a lot of upvotes.(@Whoever add screenshot)
