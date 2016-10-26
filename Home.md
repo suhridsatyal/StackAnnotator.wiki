@@ -17,6 +17,7 @@ The following figure summarizes the application from a high level.
 
 ![Conceptual Diagram](https://s3.postimg.org/ls9hyvf0z/image.png)
 
+## Contents
 1. [Architecture](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture)
 2. [Crowdsourcing and Quality Control] (https://github.com/suhridsatyal/StackAnnotator/wiki/Crowdsourcing-and-Quality-Control)
 3. [Developer Guide](https://github.com/suhridsatyal/StackAnnotator/wiki/Developer-Guide)
