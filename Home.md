@@ -4,7 +4,7 @@ StackAnnotator is a web application that allows you to add and ask for annotatio
 Visit a StackOverflow answer in this application, highlight phrases, and ask for youtube videos from your
 developer community at twitter.
 
-![popup menu](https://s12.postimg.org/viafq6ubx/popup_menu.png)
+![popup menu](https://s20.postimg.org/6yy8x42n1/displayTask.png)
 
 ![has annotation](https://s20.postimg.org/gr5igi2xp/reportVideo.png)
 
