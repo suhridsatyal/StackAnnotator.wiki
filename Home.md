@@ -6,7 +6,7 @@ developer community at twitter.
 
 ![popup menu](https://s12.postimg.org/viafq6ubx/popup_menu.png)
 
-TODO: Screenshots (Popovers: the one for requesting video, and the one which has videos)
+![has annotation](https://s20.postimg.org/m1ah7sn6l/report_Video.png)
 
 This application supports two types of users: Expert and Researcher. Experts are users who know and understand
 a particular topic. Researchers are users who would like to know more about this topic.
