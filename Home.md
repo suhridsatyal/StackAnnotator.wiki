@@ -4,6 +4,8 @@ StackAnnotator is a web application that allows you to add and ask for annotatio
 Visit a StackOverflow answer in this application, highlight phrases, and ask for youtube videos from your
 developer community at twitter.
 
+![popup menu](https://s12.postimg.org/viafq6ubx/popup_menu.png)
+
 TODO: Screenshots (Popovers: the one for requesting video, and the one which has videos)
 
 This application supports two types of users: Expert and Researcher. Experts are users who know and understand
