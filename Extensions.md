@@ -14,4 +14,4 @@
 
 **4. Other extensions**
 
-   These can include Gamification, NLP, Interactive Help, Facebook integration, etc. However, we believe the above three features will provide more value that these extension.
+   These can include Gamification, NLP, Interactive Help, Facebook integration, etc. However, we believe the above three features will provide more value that these extensions.
