@@ -4,11 +4,11 @@ StackAnnotator is a web application that allows you to add and ask for annotatio
 Visit a StackOverflow answer in this application, highlight phrases, and ask for youtube videos from your
 developer community at twitter.
 
-![popup menu](https://s15.postimg.org/415s61l1n/popover.png)
+![popup menu](https://i.imgur.com/zBgvRgL.png)
 
 _Popup Menu appearing after an Answer keyword is highlighted_
 
-![has annotation](https://s16.postimg.org/65keaijwl/report_Video.png)
+![has annotation](https://i.imgur.com/dvwDjen.png)
 
 _Video Annotations Menu appearing after annotation is moused over_
 
@@ -20,7 +20,7 @@ Researchers can use this application to highlight text in StackOverflow answers,
 These requests are tweeted by this application. Each tweet has a URL, which leads to a page where the text is highlighed. Under the highlighted text, experts can submit Youtube URLs.
 The following figure summarizes the application from a high level:
 
-![Conceptual Diagram](https://s3.postimg.org/ls9hyvf0z/image.png)
+![Conceptual Diagram](http://i.imgur.com/R5KXUhO.png)
 
 ## Contents
 1. [Architecture](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture)
