@@ -1,7 +1,7 @@
 ## Overview
 Our project is comprised of two independent applications, the **[Web UI or frontend](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture#web-ui-application)** and **[backend](https://github.com/suhridsatyal/StackAnnotator/wiki/Architecture#backend-application)** that communicate with each other. They can even be deployed on different servers. The **Web UI** application communicates to the **backend** through a RESTful **[API](https://github.com/suhridsatyal/StackAnnotator/wiki/API-Documentation)**.
 
-![Architectural Diagram](https://s14.postimg.org/tax5lpsa9/Phase2_Structure_Diagram2.png)
+![Architectural Diagram](http://i.imgur.com/1mzqT21.png)
 
 
 The application is served through Nginx and uWSGI. Nginx acts as a http server and reverse proxy. It serves the frontend as static files, and serves backend by forwarding the request to uWSGI. uWSGI executes the Django backend.
